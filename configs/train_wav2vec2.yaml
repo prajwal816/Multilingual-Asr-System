@@ -1,0 +1,22 @@
+model:
+  name: "facebook/wav2vec2-base-960h"
+  type: "wav2vec2"
+  language: "multilingual" # Will simulate phonetic mapping
+
+data:
+  dataset_name: "dummy_multilingual"
+  language_codes: ["en", "es", "fr"]
+  max_duration_s: 30
+  sampling_rate: 16000
+
+training:
+  output_dir: "experiments/wav2vec2_baseline"
+  per_device_train_batch_size: 8
+  gradient_accumulation_steps: 2
+  learning_rate: 5e-5
+  num_train_epochs: 3
+  fp16: true
+  logging_steps: 10
+  eval_steps: 50
+  save_steps: 50
+  seed: 42

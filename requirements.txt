@@ -1,0 +1,13 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+datasets
+evaluate
+jiwer
+librosa
+soundfile
+pyyaml
+tqdm
+accelerate
+numpy
+pandas
